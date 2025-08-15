@@ -1,0 +1,148 @@
+.main-footer {
+  --primary: #ff6b98;
+  --secondary: #6b5bff;
+  --text: #333;
+  --text-light: #666;
+  --border: rgba(0, 0, 0, 0.1);
+
+  background-color: rgb(245, 242, 242);
+  color: var(--text);
+  padding: 2rem 0;
+  font-family: 'Inter', sans-serif;
+  border-top: 1px solid var(--border);
+  font-size: 1rem;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .main-footer {
+  background-color: #1a1a2e;
+  --text: #e0e0e0;
+  --text-light: #b0b0b0;
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+.footer-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-section {
+  padding: 1rem;
+  text-align: center;
+}
+
+.footer-default{
+  display: flex;
+  justify-content: center;
+}
+
+.footer-section h3 {
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.footer-section p,
+.footer-section li {
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.footer-section ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.footer-section li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-section li:before {
+  content: "—";
+  margin-right: 0.3rem;
+  color: var(--primary);
+}
+
+.footer-legal {
+  display: flex;
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.copyright {
+  color: var(--text-light);
+  font-size: 0.65rem;
+}
+
+.legal-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.legal-links a {
+  color: var(--text-light);
+  font-size: 0.65rem;
+  text-align: left;
+  text-decoration: none;
+}
+
+.legal-links a:hover {
+  color: var(--primary);
+}
+
+.legal-links span {
+  color: var(--text-light);
+  opacity: 0.5;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mission-statement {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    gap: 1.5rem;
+  }
+
+  .footer-legal {
+    margin-top: 2rem;
+  }
+
+  .main-footer {
+    padding: 1.5rem 0;
+  }
+
+  .footer-section {
+    padding: 0.8rem;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
